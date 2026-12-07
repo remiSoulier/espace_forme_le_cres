@@ -6,21 +6,23 @@
 <title>Contact — Espace Forme le Crès</title>
 <meta name="description" content="Contacter Espace Forme : 6 rue du Couchant, ZA Le Crès. Tél 04 67 87 17 03. Ouvert 7j/7 de 6h à 23h.">
 <meta name="theme-color" content="#0A0A0A">
-<link rel="icon" href="assets/img/LOGO2.png">
+<link rel="icon" href="assets/img/favicon-64.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="topbar"><div class="wrap">
   <p>Ouvert <b>06h00 – 23h00</b> · 7j/7 non-stop</p><p>Coachs toute la journée</p><p>Salle climatisée</p>
 </div></div>
 <header class="header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2.png" alt="Espace Forme" width="96" height="54"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2-240.webp" alt="Espace Forme" width="96" height="54"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
       <a href="cours-collectifs.html">Spinning</a>
       <a href="musculation.html">Musculation</a>
       <a href="force-athletique.html">Force athlétique</a>
@@ -29,9 +31,9 @@
     </nav>
   </div>
 </header>
-<main>
+<main id="contenu" tabindex="-1">
 <section class="page-hero">
-  <img src="assets/img/salle5.jpg" alt="" style="object-position:center">
+  <img fetchpriority="high" src="assets/img/salle5-800.webp" srcset="assets/img/salle5-800.webp 800w, assets/img/salle5-1600.webp 1600w" sizes="100vw" width="1600" height="1042" alt="" style="object-position:center">
   <div class="wrap">
     <p class="spaced kicker">Nous trouver</p>
     <h1 class="t">Contact</h1>
@@ -46,21 +48,23 @@
       <p class="spaced kicker">Espace Forme · Le Crès</p>
       <h2 class="t">Venez <span class="rouge">nous voir</span></h2>
       <ul class="info-list">
-        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><span class="spaced" style="display:block;font-size:10px;color:var(--gris-texte)">Adresse</span>6 rue du Couchant, ZA Le Crès</span></li>
-        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16"/><path d="m2 6 10 7 10-7"/></svg></span><span><span class="spaced" style="display:block;font-size:10px;color:var(--gris-texte)">E-mail</span><a href="mailto:espaceformephysique@gmail.com">espaceformephysique@gmail.com</a></span></li>
-        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><span class="spaced" style="display:block;font-size:10px;color:var(--gris-texte)">Téléphone</span><a href="tel:0467871703">04 67 87 17 03</a> · <a href="tel:0673189947">06 73 18 99 47</a></span></li>
-        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span><span class="spaced" style="display:block;font-size:10px;color:var(--gris-texte)">Horaires</span>Ouvert de 06h00 à 23h00, 7j/7 — non stop</span></li>
+        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><span class="spaced" style="display:block;font-size:12px;color:var(--gris-texte)">Adresse</span>6 rue du Couchant, ZA Le Crès</span></li>
+        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16"/><path d="m2 6 10 7 10-7"/></svg></span><span><span class="spaced" style="display:block;font-size:12px;color:var(--gris-texte)">E-mail</span><a href="mailto:espaceformephysique@gmail.com">espaceformephysique@gmail.com</a></span></li>
+        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><span class="spaced" style="display:block;font-size:12px;color:var(--gris-texte)">Téléphone</span><a href="tel:0467871703">04 67 87 17 03</a> · <a href="tel:0673189947">06 73 18 99 47</a></span></li>
+        <li><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span><span class="spaced" style="display:block;font-size:12px;color:var(--gris-texte)">Horaires</span>Ouvert de 06h00 à 23h00, 7j/7 — non stop</span></li>
       </ul>
       <div class="map-box" style="margin-top:40px;min-height:340px"><iframe class="map" style="min-height:340px" title="Espace Forme sur la carte" src="https://www.google.com/maps?q=6%20rue%20du%20Couchant%2C%20ZA%20Le%20Cr%C3%A8s%2C%20Le%20Cr%C3%A8s&output=embed" loading="lazy"></iframe></div>
     </div>
     <form class="form reveal" id="contact-form">
       <h2 class="t">Pour toute <span class="rouge">demande</span></h2>
-      <div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" required autocomplete="name"></div>
-      <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <p class="form-req"><span aria-hidden="true">*</span> Champs obligatoires</p>
+      <div class="field"><label for="nom">Nom <span class="req" aria-hidden="true">*</span></label><input id="nom" name="nom" type="text" required autocomplete="name"></div>
+      <div class="field"><label for="email">E-mail <span class="req" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email"></div>
       <div class="field"><label for="objet">Objet</label><input id="objet" name="objet" type="text"></div>
-      <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required placeholder="Rédigez votre message ici..."></textarea></div>
+      <div class="field"><label for="message">Message <span class="req" aria-hidden="true">*</span></label><textarea id="message" name="message" rows="5" required placeholder="Rédigez votre message ici..."></textarea></div>
       <button class="btn btn-rouge" type="submit"><span>Envoyer</span></button>
       <p class="form-note">L'envoi ouvre votre messagerie avec le message pré-rempli.</p>
+      <p class="form-status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
@@ -90,7 +94,7 @@
           <li><a href="https://www.facebook.com/Espace-FORME-1717182051873374/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>
-      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane.png" alt="Force Occitane" loading="lazy"></a></div>
+      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane-520.webp" width="520" height="454" alt="Force Occitane" loading="lazy"></a></div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Espace Forme le Crès</span>
@@ -98,6 +102,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/main.js?v=6"></script>
+<script src="assets/main.js?v=7"></script>
 </body>
 </html>

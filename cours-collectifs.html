@@ -6,21 +6,23 @@
 <title>Spinning — Cours collectifs — Espace Forme le Crès</title>
 <meta name="description" content="Cours de spinning au Crès : planning 2026-2027, séances guidées par un coach en salle climatisée.">
 <meta name="theme-color" content="#0A0A0A">
-<link rel="icon" href="assets/img/LOGO2.png">
+<link rel="icon" href="assets/img/favicon-64.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="topbar"><div class="wrap">
   <p>Ouvert <b>06h00 – 23h00</b> · 7j/7 non-stop</p><p>Coachs toute la journée</p><p>Salle climatisée</p>
 </div></div>
 <header class="header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2.png" alt="Espace Forme" width="96" height="54"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2-240.webp" alt="Espace Forme" width="96" height="54"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
       <a href="cours-collectifs.html" aria-current="page">Spinning</a>
       <a href="musculation.html">Musculation</a>
       <a href="force-athletique.html">Force athlétique</a>
@@ -29,9 +31,9 @@
     </nav>
   </div>
 </header>
-<main>
+<main id="contenu" tabindex="-1">
 <section class="page-hero">
-  <img src="assets/img/cours-collectifs-spinning.jpg" alt="" style="object-position:center">
+  <img fetchpriority="high" src="assets/img/cours-collectifs-spinning-800.webp" srcset="assets/img/cours-collectifs-spinning-800.webp 800w, assets/img/cours-collectifs-spinning-1600.webp 1600w" sizes="100vw" width="1600" height="901" alt="" style="object-position:center">
   <div class="wrap">
     <p class="spaced kicker">Salle cardio</p>
     <h1 class="t">Spinning</h1>
@@ -69,7 +71,7 @@
 <section class="sec dark">
   <div class="corner br"></div>
   <div class="wrap reveal" style="max-width:900px;text-align:center">
-    <p class="spaced" style="color:var(--rouge);margin-bottom:18px">Coachs toute la journée</p>
+    <p class="spaced" style="color:var(--rouge-clair);margin-bottom:18px">Coachs toute la journée</p>
     <h2 class="t">Nos coachs vous accompagnent<br><span class="rouge italic">dans vos projets</span></h2>
     <div class="btns" style="justify-content:center"><a class="btn btn-rouge" href="contact.html"><span>Nous contacter</span></a></div>
   </div>
@@ -100,7 +102,7 @@
           <li><a href="https://www.facebook.com/Espace-FORME-1717182051873374/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>
-      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane.png" alt="Force Occitane" loading="lazy"></a></div>
+      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane-520.webp" width="520" height="454" alt="Force Occitane" loading="lazy"></a></div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Espace Forme le Crès</span>
@@ -108,6 +110,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/main.js?v=6"></script>
+<script src="assets/main.js?v=7"></script>
 </body>
 </html>

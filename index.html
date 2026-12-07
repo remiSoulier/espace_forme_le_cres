@@ -6,21 +6,23 @@
 <title>Espace Forme le Crès — Salle de sport, musculation, spinning, force athlétique</title>
 <meta name="description" content="Espace Forme, votre salle de sport au Crès : musculation, spinning et force athlétique. Ouvert 7j/7 de 6h à 23h, coachs toute la journée.">
 <meta name="theme-color" content="#0A0A0A">
-<link rel="icon" href="assets/img/LOGO2.png">
+<link rel="icon" href="assets/img/favicon-64.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="topbar"><div class="wrap">
   <p>Ouvert <b>06h00 – 23h00</b> · 7j/7 non-stop</p><p>Coachs toute la journée</p><p>Salle climatisée</p>
 </div></div>
 <header class="header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2.png" alt="Espace Forme" width="96" height="54"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2-240.webp" alt="Espace Forme" width="96" height="54"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
       <a href="cours-collectifs.html">Spinning</a>
       <a href="musculation.html">Musculation</a>
       <a href="force-athletique.html">Force athlétique</a>
@@ -29,12 +31,12 @@
     </nav>
   </div>
 </header>
-<main>
+<main id="contenu" tabindex="-1">
 <section class="hero">
   <div class="wrap">
     <div class="reveal">
       <p class="spaced kicker">Espace Forme · Le Crès</p>
-      <h1 class="t">Dépasse<span class="rouge italic">tes limites</span></h1>
+      <h1 class="t">Dépasse <span class="rouge italic">tes limites</span></h1>
       <p class="lead" style="margin-top:26px">Musculation, spinning et force athlétique. Votre salle de sport au Crès, ouverte 7j/7 avec des coachs passionnés à vos côtés.</p>
       <div class="btns">
         <a class="btn btn-rouge" href="contact.html"><span>Nous contacter</span></a>
@@ -42,7 +44,7 @@
       </div>
     </div>
     <div class="hero-media reveal">
-      <img src="assets/img/ESPACEFORMEBG6.jpg" alt="Athlète en position de soulevé de terre à Espace Forme">
+      <img fetchpriority="high" src="assets/img/ESPACEFORMEBG6-800.webp" srcset="assets/img/ESPACEFORMEBG6-800.webp 800w, assets/img/ESPACEFORMEBG6-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" width="1600" height="900" alt="Athlète en position de soulevé de terre à Espace Forme">
       <div class="hero-tag"><span class="t">Force <span class="rouge">Occitane</span></span><a href="https://www.instagram.com/forceoccitane/" target="_blank" rel="noopener">@forceoccitane</a></div>
     </div>
   </div>
@@ -50,7 +52,7 @@
 
 <section class="sec sec-blanc">
   <div class="wrap split">
-    <div class="photo-frame reveal"><img src="assets/img/salle5.jpg" alt="Salle de musculation Espace Forme" loading="lazy"></div>
+    <div class="photo-frame reveal"><img src="assets/img/salle5-800.webp" srcset="assets/img/salle5-800.webp 800w, assets/img/salle5-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" width="1600" height="1042" alt="Salle de musculation Espace Forme" loading="lazy"></div>
     <div class="reveal">
       <p class="spaced kicker">Coachs toute la journée</p>
       <h2 class="t">Votre salle de sport <span class="rouge">au Crès</span></h2>
@@ -75,7 +77,7 @@
     </div>
     <div class="cards">
     <a class="card reveal" href="cours-collectifs.html">
-      <div class="card-img"><img src="assets/img/cours-collectifs-spinning.jpg" alt="" loading="lazy"></div>
+      <div class="card-img"><img src="assets/img/cours-collectifs-spinning-800.webp" srcset="assets/img/cours-collectifs-spinning-800.webp 800w, assets/img/cours-collectifs-spinning-1600.webp 1600w" sizes="(max-width:640px) 100vw, (max-width:1080px) 50vw, 25vw" width="1600" height="901" alt="" loading="lazy"></div>
       <div class="card-body">
         <span class="card-num">01</span>
         <h3 class="t">Spinning</h3>
@@ -84,7 +86,7 @@
       </div>
     </a>
     <a class="card reveal" href="musculation.html">
-      <div class="card-img"><img src="assets/img/MUSCULATIONBG2.jpg" alt="" loading="lazy"></div>
+      <div class="card-img"><img src="assets/img/MUSCULATIONBG2-800.webp" srcset="assets/img/MUSCULATIONBG2-800.webp 800w, assets/img/MUSCULATIONBG2-1600.webp 1600w" sizes="(max-width:640px) 100vw, (max-width:1080px) 50vw, 25vw" width="1600" height="685" alt="" loading="lazy"></div>
       <div class="card-body">
         <span class="card-num">02</span>
         <h3 class="t">Musculation</h3>
@@ -93,7 +95,7 @@
       </div>
     </a>
     <a class="card reveal" href="force-athletique.html">
-      <div class="card-img"><img src="assets/img/carousel10.jpg" alt="" loading="lazy"></div>
+      <div class="card-img"><img src="assets/img/carousel10-800.webp" srcset="assets/img/carousel10-800.webp 800w, assets/img/carousel10-1600.webp 1600w" sizes="(max-width:640px) 100vw, (max-width:1080px) 50vw, 25vw" width="1600" height="952" alt="" loading="lazy"></div>
       <div class="card-body">
         <span class="card-num">03</span>
         <h3 class="t">Force athlétique</h3>
@@ -102,7 +104,7 @@
       </div>
     </a>
     <a class="card reveal" href="abonnement.html">
-      <div class="card-img"><img src="assets/img/cours-collectifs-bg.jpg" alt="" loading="lazy"></div>
+      <div class="card-img"><img src="assets/img/cours-collectifs-bg-800.webp" srcset="assets/img/cours-collectifs-bg-800.webp 800w, assets/img/cours-collectifs-bg-1600.webp 1600w" sizes="(max-width:640px) 100vw, (max-width:1080px) 50vw, 25vw" width="1600" height="1067" alt="" loading="lazy"></div>
       <div class="card-body">
         <span class="card-num">04</span>
         <h3 class="t">Abonnement</h3>
@@ -116,9 +118,9 @@
 
 <section class="sec anthracite">
   <div class="wrap club reveal">
-    <img class="club-logo" src="assets/img/logo-force-occitane.png" alt="Force Occitane" loading="lazy">
+    <img class="club-logo" src="assets/img/logo-force-occitane-520.webp" width="520" height="454" alt="Force Occitane" loading="lazy">
     <div>
-      <p class="spaced" style="color:var(--rouge);margin-bottom:14px">Le club de force de la salle</p>
+      <p class="spaced" style="color:var(--rouge-clair);margin-bottom:14px">Le club de force de la salle</p>
       <h2 class="t">Force <span class="rouge italic">Occitane</span></h2>
       <p class="lead" style="color:rgba(255,255,255,.72)">Le club de force athlétique d'Espace Forme, créé en 2000 par Stéphane Berot. Squat, bench, deadlift : un seul objectif, le total.</p>
     </div>
@@ -174,7 +176,7 @@
           <li><a href="https://www.facebook.com/Espace-FORME-1717182051873374/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>
-      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane.png" alt="Force Occitane" loading="lazy"></a></div>
+      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane-520.webp" width="520" height="454" alt="Force Occitane" loading="lazy"></a></div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Espace Forme le Crès</span>
@@ -182,6 +184,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/main.js?v=6"></script>
+<script src="assets/main.js?v=7"></script>
 </body>
 </html>

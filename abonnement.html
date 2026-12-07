@@ -6,21 +6,23 @@
 <title>Tarifs & abonnements — Espace Forme le Crès</title>
 <meta name="description" content="Tarifs et forfaits Espace Forme : fidélité, étudiant, salariés, force compétition. Toutes les activités et le coaching inclus.">
 <meta name="theme-color" content="#0A0A0A">
-<link rel="icon" href="assets/img/LOGO2.png">
+<link rel="icon" href="assets/img/favicon-64.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="topbar"><div class="wrap">
   <p>Ouvert <b>06h00 – 23h00</b> · 7j/7 non-stop</p><p>Coachs toute la journée</p><p>Salle climatisée</p>
 </div></div>
 <header class="header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2.png" alt="Espace Forme" width="96" height="54"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Espace Forme — accueil"><img src="assets/img/LOGO2-240.webp" alt="Espace Forme" width="96" height="54"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
       <a href="cours-collectifs.html">Spinning</a>
       <a href="musculation.html">Musculation</a>
       <a href="force-athletique.html">Force athlétique</a>
@@ -29,12 +31,12 @@
     </nav>
   </div>
 </header>
-<main>
+<main id="contenu" tabindex="-1">
 <section class="page-hero">
-  <img src="assets/img/cours-collectifs-bg.jpg" alt="" style="object-position:center">
+  <img fetchpriority="high" src="assets/img/cours-collectifs-bg-800.webp" srcset="assets/img/cours-collectifs-bg-800.webp 800w, assets/img/cours-collectifs-bg-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="" style="object-position:center">
   <div class="wrap">
     <p class="spaced kicker">Nos forfaits</p>
-    <h1 class="t">Tarifs<br><span class="rouge italic">& forfaits</span></h1>
+    <h1 class="t">Tarifs <br><span class="rouge italic">& forfaits</span></h1>
     <p class="lead">Un abonnement adapté à chaque profil. Toutes les formules comprennent l'accès à l'ensemble des activités et le coaching. (Hors coaching compétition)</p>
     
   </div>
@@ -49,14 +51,14 @@
       <table class="pricing">
         <thead><tr><th scope="col">Forfaits</th><th scope="col">À l'année</th><th scope="col">Semestre</th><th scope="col">Trimestre</th><th scope="col">50 cartes journée</th></tr></thead>
         <tbody>
-        <tr><th scope="row">Fidélité</th><td>360 €<small>/ 5x</small></td><td class="x" aria-label="Non disponible">—</td><td class="x" aria-label="Non disponible">—</td><td class="x" aria-label="Non disponible">—</td></tr>
+        <tr><th scope="row">Fidélité</th><td>360 €<small>/ 5x</small></td><td class="x"><span aria-hidden="true">—</span><span class="sr-only">Non disponible</span></td><td class="x"><span aria-hidden="true">—</span><span class="sr-only">Non disponible</span></td><td class="x"><span aria-hidden="true">—</span><span class="sr-only">Non disponible</span></td></tr>
         <tr><th scope="row">Étudiant sans emploi</th><td>370 €<small>/ 5x</small></td><td>260 €<small>/ 3x</small></td><td>150 €<small>/ 2x</small></td><td>270 €<small>/ 3x</small></td></tr>
         <tr><th scope="row">Salariés</th><td>380 €<small>/ 5x</small></td><td>270 €<small>/ 3x</small></td><td>160 €<small>/ 2x</small></td><td>270 €<small>/ 3x</small></td></tr>
         <tr class="hot"><th scope="row">Force <span class="rouge">Compétition</span><span class="pop">Populaire</span></th><td>420 €<small>/ 5x</small></td><td>320 €<small>/ 3x</small></td><td>210 €<small>/ 2x</small></td><td>270 €<small>/ 3x</small></td></tr>
         </tbody>
       </table>
       <div class="plans">
-      <div class="plan"><h3 class="t">Fidélité</h3><dl><dt>À l'année</dt><dd>360 € <small style="font-family:var(--texte);font-size:12px">/ 5x</small></dd><dt>Semestre</dt><dd class="x">—</dd><dt>Trimestre</dt><dd class="x">—</dd><dt>50 cartes journée</dt><dd class="x">—</dd></dl></div>
+      <div class="plan"><h3 class="t">Fidélité</h3><dl><dt>À l'année</dt><dd>360 € <small style="font-family:var(--texte);font-size:12px">/ 5x</small></dd><dt>Semestre</dt><dd class="x"><span aria-hidden="true">—</span><span class="sr-only">Non disponible</span></dd><dt>Trimestre</dt><dd class="x"><span aria-hidden="true">—</span><span class="sr-only">Non disponible</span></dd><dt>50 cartes journée</dt><dd class="x"><span aria-hidden="true">—</span><span class="sr-only">Non disponible</span></dd></dl></div>
       <div class="plan"><h3 class="t">Étudiant sans emploi</h3><dl><dt>À l'année</dt><dd>370 € <small style="font-family:var(--texte);font-size:12px">/ 5x</small></dd><dt>Semestre</dt><dd>260 € <small style="font-family:var(--texte);font-size:12px">/ 3x</small></dd><dt>Trimestre</dt><dd>150 € <small style="font-family:var(--texte);font-size:12px">/ 2x</small></dd><dt>50 cartes journée</dt><dd>270 € <small style="font-family:var(--texte);font-size:12px">/ 3x</small></dd></dl></div>
       <div class="plan"><h3 class="t">Salariés</h3><dl><dt>À l'année</dt><dd>380 € <small style="font-family:var(--texte);font-size:12px">/ 5x</small></dd><dt>Semestre</dt><dd>270 € <small style="font-family:var(--texte);font-size:12px">/ 3x</small></dd><dt>Trimestre</dt><dd>160 € <small style="font-family:var(--texte);font-size:12px">/ 2x</small></dd><dt>50 cartes journée</dt><dd>270 € <small style="font-family:var(--texte);font-size:12px">/ 3x</small></dd></dl></div>
       <div class="plan hot"><h3 class="t">Force <span class="rouge">Compétition</span><span class="pop">Populaire</span></h3><dl><dt>À l'année</dt><dd>420 € <small style="font-family:var(--texte);font-size:12px">/ 5x</small></dd><dt>Semestre</dt><dd>320 € <small style="font-family:var(--texte);font-size:12px">/ 3x</small></dd><dt>Trimestre</dt><dd>210 € <small style="font-family:var(--texte);font-size:12px">/ 2x</small></dd><dt>50 cartes journée</dt><dd>270 € <small style="font-family:var(--texte);font-size:12px">/ 3x</small></dd></dl></div>
@@ -92,7 +94,7 @@
           <li><a href="https://www.facebook.com/Espace-FORME-1717182051873374/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>
-      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane.png" alt="Force Occitane" loading="lazy"></a></div>
+      <div><a href="force-athletique.html"><img class="fo-logo" src="assets/img/logo-force-occitane-520.webp" width="520" height="454" alt="Force Occitane" loading="lazy"></a></div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Espace Forme le Crès</span>
@@ -100,6 +102,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/main.js?v=6"></script>
+<script src="assets/main.js?v=7"></script>
 </body>
 </html>
