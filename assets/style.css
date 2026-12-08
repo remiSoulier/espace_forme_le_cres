@@ -1,3 +1,6 @@
+/* Polices hébergées sur le site (pas d'appel à Google) */
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/montserrat-latin.woff2) format('woff2')}
 /* Espace Forme le Crès — charte Force Occitane
    Noir + blanc + rouge / force / sobriété / modernité / performance */
 :root{
@@ -107,7 +110,7 @@ section{position:relative}
 .hero-tag{position:absolute;left:-4%;bottom:9%;background:var(--noir);color:var(--blanc);padding:16px 26px;transform:skewX(var(--skew))}
 .hero-tag>*{transform:skewX(8deg)}
 .hero-tag .t{font-size:34px;display:block;line-height:1.1}
-.hero-tag a{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--rouge-clair);text-decoration:none;display:block;padding:12px 0 2px;margin-bottom:-6px}
+.hero-tag a{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--rouge-clair);text-decoration:none;display:block;padding:15px 0 10px;margin:-3px 0 -14px}
 
 /* ---------- Chiffres encadrés ---------- */
 .frame-stats{display:flex;align-items:stretch;border:3px solid var(--rouge);margin-top:40px;max-width:560px}
